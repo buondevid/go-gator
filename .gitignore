@@ -1,0 +1,25 @@
+.DS_Store
+
+# Go build artifacts
+/gator
+/go-blog
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage
+coverage.out
+
+# Local environment files
+.env
+.env.*
+
+# Editor folders
+.idea/
+.vscode/

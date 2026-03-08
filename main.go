@@ -8,8 +8,8 @@ import (
 
 	"encoding/xml"
 	"fmt"
-	"go-blog/internal/config"
-	"go-blog/internal/database"
+	"github.com/buondevid/go-gator/internal/config"
+	"github.com/buondevid/go-gator/internal/database"
 	"html"
 
 	"net/http"

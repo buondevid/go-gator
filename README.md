@@ -27,14 +27,16 @@ gator
 
 `go run .` is intended for local development. Once installed or built, the program should be run as a normal compiled binary.
 
+The Go module path for this project is `github.com/buondevid/go-gator`.
+
 ## Local development
 
 To run the project locally from source:
 
 ```bash
 git clone https://github.com/buondevid/go-gator.git
-cd gator
-go build
+cd go-gator
+go build -o gator
 ```
 
 This builds a local binary in the repo root. You can then run it with:

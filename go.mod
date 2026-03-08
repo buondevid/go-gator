@@ -1,4 +1,4 @@
-module go-blog
+module github.com/buondevid/go-gator
 
 go 1.25.0
 
